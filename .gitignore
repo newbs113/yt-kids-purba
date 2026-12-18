@@ -1,0 +1,15 @@
+.venv/
+.cache-narasi/
+__pycache__/
+hasil/
+*.mp4
+
+# Omega snapshot exclusions
+.env
+*.keystore
+*-token*.txt
+*-token-hash.txt
+app.db*
+node_modules/
+.venv/
+__pycache__/

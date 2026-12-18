@@ -1,0 +1,32 @@
+{
+  "judul": "Triceratops yang Ramah",
+  "format": "vertikal",
+  "output": "hasil/triceratops-ramah.mp4",
+  "fps": 30,
+  "musik": {
+    "aktif": true,
+    "volume": 0.12
+  },
+  "normalisasi": true,
+  "adegan": [
+    {
+      "gambar": "assets/adegan-01.png",
+      "caption": "Halo! Ini Triceratops!",
+      "teks_narasi": "Halo teman-teman! Kenalan yuk, ini Triceratops!",
+      "gerak": "zoom_masuk"
+    },
+    {
+      "gambar": "assets/adegan-02.png",
+      "caption": "Tanduknya ada tiga",
+      "narasi": "assets/narasi-02.mp3",
+      "gerak": "pan_kanan",
+      "jeda_setelah": 0.5
+    },
+    {
+      "gambar": "assets/adegan-03.png",
+      "caption": "Sampai jumpa!",
+      "durasi": 3.0,
+      "gerak": "diam"
+    }
+  ]
+}
